@@ -21,6 +21,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
 - `agent/knowledge/appsec-vulnerabilities.md`: referência técnica para análise defensiva de vulnerabilidades (AppSec), começando por SQL Injection.
+- `agent/knowledge/security-basics.md`: fundamentos de Segurança da Informação (tríade CIA, avaliação de risco contextual, boas práticas de AppSec e referências OWASP, CWE e MITRE ATT&CK).
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
