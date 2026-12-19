@@ -1,9 +1,13 @@
 """
 Laboratório educacional de AppSec — Análise Defensiva de Vulnerabilidades.
 
-ATENÇÃO: Este código contém uma vulnerabilidade INTENCIONAL de SQL Injection
-para fins de estudo e demonstração em ambiente local controlado.
-NÃO utilize este código em produção.
+Esta é a versão CORRIGIDA do laboratório: a função autenticar() utiliza
+consultas SQL parametrizadas com placeholders (?) do SQLite.
+
+Observações importantes:
+- Utiliza SQLite em memória (:memory:) com dados fictícios.
+- O armazenamento de senhas em texto puro é apenas uma simplificação didática.
+- NÃO utilize este código em produção.
 """
 
 import sqlite3

@@ -36,10 +36,10 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 
 Baixe este repositório do jeito mais simples para você:
 
-- **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
+- **Com Git:** no terminal, rode `git clone https://github.com/marhy001/dio-agent-security.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
+Depois, abra no **Google Antigravity** (ou outro harness compatível) a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent-security`; pelo .zip, `dio-agent-security-main`). O Antigravity lê o `AGENTS.md` automaticamente e já carrega a persona, a base de conhecimento e as skills do mentor.
 
 ### 3️⃣ Converse
 
@@ -121,20 +121,81 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ---
 
+## 🛡️ A especialização e por quê
+
+Este repositório evoluiu o **DIO Agent** para atuar também como **mentor de análise defensiva de vulnerabilidades (AppSec)**. O objetivo é ajudar estudantes a identificar falhas em código, avaliar riscos com contexto (CWE, OWASP Top 10 e MITRE ATT&CK), aplicar correções seguras e validar mitigações.
+
+Toda a especialização foi construída **exclusivamente por meio de arquivos Markdown** (regras, persona, base de conhecimento e skills), **sem treinamento nem alteração de modelo de IA**.
+
+| Arquivo | Função na especialização |
+|---------|--------------------------|
+| [AGENTS.md](AGENTS.md) | Registra a skill `vulnerability-analysis`, a base de conhecimento de segurança e a diretriz de atuação estritamente defensiva. |
+| [agent/persona.md](agent/persona.md) | Incorpora o perfil de mentor técnico em cibersegurança/AppSec, priorizando contexto, evidências e práticas responsáveis. |
+| [agent/knowledge/security-basics.md](agent/knowledge/security-basics.md) | Base de conhecimento com fundamentos de segurança, tríade CIA, avaliação de risco contextual, boas práticas de AppSec e diferenças entre OWASP Top 10, CWE e MITRE ATT&CK. |
+| [agent/knowledge/appsec-vulnerabilities.md](agent/knowledge/appsec-vulnerabilities.md) | Referência técnica para análise defensiva de vulnerabilidades, com SQL Injection como primeiro estudo de caso. |
+| [skills/vulnerability-analysis/SKILL.md](skills/vulnerability-analysis/SKILL.md) | Procedimento em 11 etapas para análise defensiva de vulnerabilidades e formato padrão de relatório. |
+| [skills/vulnerability-analysis/README.md](skills/vulnerability-analysis/README.md) | Documentação humana explicando o objetivo, o fluxo e os limites da skill. |
+| [lab/app.py](lab/app.py) | Laboratório local em Python + SQLite em memória usado como estudo de caso (versão corrigida com consultas parametrizadas). |
+
+---
+
+## 🧪 Laboratório local (`lab/app.py`)
+
+O arquivo [lab/app.py](lab/app.py) simula um sistema simples de autenticação em Python com banco SQLite em memória (`:memory:`) e dados fictícios (`estudante` / `senha123`), sem dependências externas.
+
+A versão atualmente armazenada no repositório utiliza **consultas SQL parametrizadas** (`?`) e representa o **código já corrigido** após a análise inicial de SQL Injection.
+
+Para executar localmente:
+
+```powershell
+py lab/app.py
+```
+
+---
+
+## 📸 Evidências
+
+Registros da análise inicial, aplicação da correção e testes de comportamento do agente:
+
+- ![Análise inicial](docs/evidencias/01-analise-inicial.png)
+- ![Correção aplicada](docs/evidencias/02-correcao-aplicada.png)
+- ![Teste de contexto AppSec](docs/evidencias/03-teste-contexto-appsec.png)
+- ![Teste servidor Ubuntu](docs/evidencias/04-teste-servidor-ubuntu.png)
+
+---
+
 ## 🗂️ Estrutura do repositório
 
 ```
-dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
+dio-agent-security/
+├── README.md                          Este guia
+├── AGENTS.md                          Definição do agente (lida pelo harness)
+├── CLAUDE.md                          Atalho para o Claude Code
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO e segurança (inclui `security-basics.md` e `appsec-vulnerabilities.md`)
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md                     A personalidade e o tom do agente
+│   └── knowledge/                     Base de conhecimento (DIO e segurança)
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
+│       ├── security-basics.md
+│       └── appsec-vulnerabilities.md
+├── lab/
+│   └── app.py                         Laboratório local (versão corrigida)
+├── skills/                            Uma pasta por skill, cada uma com seu SKILL.md
+│   ├── ai-builder-path/
+│   ├── explain-concept/
+│   ├── portfolio-review/
+│   ├── study-plan/
+│   ├── unblock-challenge/
+│   ├── vulnerability-analysis/        Skill de análise defensiva de vulnerabilidades
+│   └── web-search/
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+    ├── glossary.md                    Glossário de termos
+    ├── youcom-mcp.md                  Como conectar a busca do You.com
+    └── evidencias/                    Capturas de tela das análises e testes
+        ├── 01-analise-inicial.png
+        ├── 02-correcao-aplicada.png
+        ├── 03-teste-contexto-appsec.png
+        └── 04-teste-servidor-ubuntu.png
 ```
 
 ---
