@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Revisa código com foco defensivo para identificar e corrigir falhas (ex.: SQL Injection) | "Esse trecho de código tem alguma vulnerabilidade?" |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -101,6 +102,15 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
 - Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
 - Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
+```
+
+**🛡️ Análise de vulnerabilidades**
+
+```
+Quero fazer uma revisão de segurança defensiva neste código.
+- Linguagem / framework: [ex: Python/Flask, Node/Express, Java/Spring]
+- O que o código faz: [ex: consulta um usuário no banco pelo ID]
+- Código: [cole o trecho de código]
 ```
 
 ---
